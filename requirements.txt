@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+transformers
+torch
+numpy
+scikit-learn
+pydantic
+emoji
+nltk
+huggingface_hub
